@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Stopwatch & Timer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<h1>⏱ Stopwatch & Timer</h1>
+
+<p class="subtitle">
+
+Professional Stopwatch and Countdown Timer
+
+</p>
+
+<!-- Stopwatch -->
+
+<div class="card">
+
+<h2>Stopwatch</h2>
+
+<div
+id="display"
+class="display">
+
+00:00:00.00
+
+</div>
+
+<div class="buttons">
+
+<button id="startBtn">
+
+▶ Start
+
+</button>
+
+<button id="pauseBtn">
+
+⏸ Pause
+
+</button>
+
+<button id="resetBtn">
+
+🔄 Reset
+
+</button>
+
+<button id="lapBtn">
+
+🏁 Lap
+
+</button>
+
+</div>
+
+<ul id="laps">
+
+</ul>
+
+</div>
+
+<!-- Timer -->
+
+<div class="card">
+
+<h2>Countdown Timer</h2>
+
+<div class="timer-input">
+
+<input
+type="number"
+id="minutes"
+placeholder="Minutes"
+min="0">
+
+<input
+type="number"
+id="seconds"
+placeholder="Seconds"
+min="0"
+max="59">
+
+</div>
+
+<div
+id="timerDisplay"
+class="display">
+
+00:00
+
+</div>
+
+<div class="buttons">
+
+<button id="timerStart">
+
+▶ Start
+
+</button>
+
+<button id="timerPause">
+
+⏸ Pause
+
+</button>
+
+<button id="timerReset">
+
+🔄 Reset
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
