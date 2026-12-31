@@ -1,0 +1,481 @@
+/* ===========================
+Reset
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+Body
+=========================== */
+
+body{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(
+135deg,
+#0f172a,
+#1d4ed8,
+#2563eb,
+#38bdf8);
+
+overflow:auto;
+
+padding:40px;
+
+}
+
+/* ===========================
+Animated Background
+=========================== */
+
+.background{
+
+position:fixed;
+
+inset:0;
+
+background:
+radial-gradient(circle at 20% 20%,rgba(255,255,255,.12),transparent 30%),
+radial-gradient(circle at 80% 30%,rgba(255,255,255,.08),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(255,255,255,.10),transparent 35%);
+
+animation:move 15s infinite alternate;
+
+z-index:-1;
+
+}
+
+@keyframes move{
+
+0%{
+
+transform:scale(1);
+
+}
+
+100%{
+
+transform:scale(1.15);
+
+}
+
+}
+
+/* ===========================
+Container
+=========================== */
+
+.container{
+
+width:700px;
+
+max-width:95%;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.25);
+
+border-radius:25px;
+
+padding:35px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+/* ===========================
+Heading
+=========================== */
+
+.container h1{
+
+text-align:center;
+
+color:#ffffff;
+
+font-size:36px;
+
+margin-bottom:10px;
+
+}
+
+.subtitle{
+
+text-align:center;
+
+color:#dbeafe;
+
+margin-bottom:35px;
+
+}
+
+/* ===========================
+Cards
+=========================== */
+
+.card{
+
+background:rgba(255,255,255,.15);
+
+padding:25px;
+
+border-radius:18px;
+
+margin-bottom:25px;
+
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.card h2{
+
+text-align:center;
+
+color:white;
+
+margin-bottom:20px;
+
+}
+
+/* ===========================
+Display
+=========================== */
+
+.display{
+
+font-size:42px;
+
+font-weight:700;
+
+text-align:center;
+
+color:#ffffff;
+
+margin-bottom:25px;
+
+letter-spacing:2px;
+
+}
+
+/* ===========================
+Timer Inputs
+=========================== */
+
+.timer-input{
+
+display:flex;
+
+gap:15px;
+
+margin-bottom:20px;
+
+}
+
+.timer-input input{
+
+flex:1;
+
+padding:15px;
+
+border:none;
+
+outline:none;
+
+border-radius:10px;
+
+font-size:18px;
+
+text-align:center;
+
+}
+/* ===========================
+Buttons
+=========================== */
+
+.buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:12px;
+
+flex-wrap:wrap;
+
+margin-bottom:20px;
+
+}
+
+.buttons button{
+
+padding:12px 22px;
+
+border:none;
+
+border-radius:10px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+color:white;
+
+transition:.3s;
+
+}
+
+/* ===========================
+Start Button
+=========================== */
+
+#startBtn,
+#timerStart{
+
+background:#22c55e;
+
+}
+
+#startBtn:hover,
+#timerStart:hover{
+
+background:#16a34a;
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 20px rgba(34,197,94,.35);
+
+}
+
+/* ===========================
+Pause Button
+=========================== */
+
+#pauseBtn,
+#timerPause{
+
+background:#f59e0b;
+
+}
+
+#pauseBtn:hover,
+#timerPause:hover{
+
+background:#d97706;
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================
+Reset Button
+=========================== */
+
+#resetBtn,
+#timerReset{
+
+background:#ef4444;
+
+}
+
+#resetBtn:hover,
+#timerReset:hover{
+
+background:#dc2626;
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================
+Lap Button
+=========================== */
+
+#lapBtn{
+
+background:#2563eb;
+
+}
+
+#lapBtn:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================
+Button Click Effect
+=========================== */
+
+.buttons button:active{
+
+transform:scale(.97);
+
+}
+
+/* ===========================
+Lap List
+=========================== */
+
+#laps{
+
+list-style:none;
+
+max-height:220px;
+
+overflow-y:auto;
+
+}
+
+#laps li{
+
+background:rgba(255,255,255,.12);
+
+padding:12px;
+
+margin-bottom:10px;
+
+border-radius:10px;
+
+color:white;
+
+display:flex;
+
+justify-content:space-between;
+
+animation:slide .3s ease;
+
+}
+
+@keyframes slide{
+
+from{
+
+opacity:0;
+
+transform:translateX(-20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* ===========================
+Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+
+border-radius:20px;
+
+}
+
+/* ===========================
+Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.container{
+
+padding:25px;
+
+}
+
+.container h1{
+
+font-size:30px;
+
+}
+
+.display{
+
+font-size:34px;
+
+}
+
+.timer-input{
+
+flex-direction:column;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+.buttons button{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.container{
+
+padding:20px;
+
+}
+
+.container h1{
+
+font-size:26px;
+
+}
+
+.subtitle{
+
+font-size:14px;
+
+}
+
+.display{
+
+font-size:28px;
+
+}
+
+.card{
+
+padding:20px;
+
+}
+
+}
